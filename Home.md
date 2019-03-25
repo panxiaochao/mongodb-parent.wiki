@@ -1,0 +1,3 @@
+Welcome to the mongodb-parent wiki!
+# mongodb-parent
+> mongodb-parent主要负责对mongodb底层命令弱化成工具类的一个工程，具体用法详见使用教程
